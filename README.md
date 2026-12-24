@@ -4,11 +4,9 @@
 
 ---
 
-## Professional Profile
+## Professional Statement
 
-I am an aspiring cybersecurity professional with a background in Computer Science and a strong interest in information security, threat detection, and risk management. I am currently pursuing the Google Cybersecurity Professional Certificate through Coursera, developing foundational knowledge and practical skills in security operations, network security, vulnerability management, incident response, and cybersecurity automation.
-
-I value integrity, continuous learning, attention to detail, and analytical problem-solving. My goal is to apply my developing technical knowledge to help organizations protect digital assets, safeguard sensitive information, and strengthen their security posture.
+My name is Maryam. I am driven and passionate about protecting people and organizations from security threats. I enjoy working with technology, analyzing problems, and finding practical solutions.
 
 ## Education & Certifications
 
