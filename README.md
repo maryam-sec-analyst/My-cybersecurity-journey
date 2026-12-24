@@ -1,4 +1,4 @@
-# Hi, I'm an Aspiring Cybersecurity Professional 👋
+# Hi, I'm an Aspiring Cybersecurity Professional 
 
 ## About Me
 
