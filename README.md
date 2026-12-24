@@ -1,108 +1,21 @@
-# Aspiring Cybersecurity Professional
-
-**Computer Science Background | Google Cybersecurity Professional Certificate**
-
----
-
-## Professional Statement
+# Cybersecurity Portfolio
 
 My name is Maryam. I am driven and passionate about protecting people and organizations from security threats. I enjoy working with technology, analyzing problems, and finding practical solutions.
 
-## Education & Certifications
+## Repository Index
 
-- **Google Cybersecurity Professional Certificate** — Google (Coursera), In Progress
-- **Academic Background:** Computer Science
+| Folder | Artifact | Status |
+| :--- | :--- | :--- |
+| `/statement` | Professional statement and outline notes | Draft |
+| `/security-audit` | Security audit documentation | Planned |
+| `/network-analysis` | Network structure and security analysis | Planned |
+| `/linux-permissions` | Linux command-line file permission exercises | Planned |
+| `/sql-queries` | Filtered SQL queries and database security notes | Planned |
+| `/vulnerability-assessment` | Small-business vulnerability findings | Planned |
+| `/incident-journal` | Incident handler's journal entries | Planned |
+| `/log-parsing` | Text-file import and parsing scripts/notes | Planned |
 
-## Technical Skills & Competencies
+## Notes
 
-### Cybersecurity
-- Security Fundamentals
-- Security Operations (SOC)
-- Threat Detection and Analysis
-- Risk Management
-- Vulnerability Assessment
-- Incident Response
-- Security Controls
-- Network Security
-- Asset Management
-
-### Tools & Technologies
-- Linux
-- SQL
-- Python
-- Bash
-- Security Information and Event Management (SIEM)
-- Intrusion Detection Systems (IDS)
-
-### Professional Skills
-- Analytical Thinking
-- Problem-Solving
-- Attention to Detail
-- Security Documentation
-- Communication and Collaboration
-- Ethical Decision-Making
-
-## Google Cybersecurity Professional Certificate — 9 Courses
-
-Currently developing cybersecurity knowledge and practical competencies through the following courses:
-
-1. **Foundations of Cybersecurity**
-   - Cybersecurity principles, security roles, and the importance of protecting information.
-
-2. **Play It Safe: Manage Security Risks**
-   - Risk management, security frameworks, and security controls.
-
-3. **Connect and Protect: Networks and Network Security**
-   - Network infrastructure, network protocols, and network security practices.
-
-4. **Tools of the Trade: Linux and SQL**
-   - Linux commands, database queries, and security-related data analysis.
-
-5. **Assets, Threats, and Vulnerabilities**
-   - Asset protection, threat identification, and vulnerability assessment.
-
-6. **Sound the Alarm: Detection and Response**
-   - Security monitoring, incident detection, and incident response procedures.
-
-7. **Automate Cybersecurity Tasks with Python**
-   - Python programming, automation, and security-related scripting.
-
-8. **Put It to Work: Prepare for Cybersecurity Jobs**
-   - Security scenarios, professional documentation, and career preparation.
-
-9. **Accelerate Your Job Search with AI**
-   - Using AI tools to support job searching and career development.
-
-## Cybersecurity Projects
-
-This portfolio documents my cybersecurity learning journey, practical exercises, and technical development.
-
-I plan to showcase:
-
-- Hands-on cybersecurity labs
-- Linux command-line exercises
-- SQL queries and database security exercises
-- Network security activities
-- Security investigations and analysis
-- Python automation scripts
-- Incident response documentation
-- Risk assessment exercises
-
-## Professional Values
-
-- **Integrity:** Following ethical principles and responsible security practices.
-- **Continuous Learning:** Developing technical knowledge as cybersecurity evolves.
-- **Attention to Detail:** Approaching security challenges with accuracy and care.
-- **Problem-Solving:** Identifying potential threats and developing effective solutions.
-
-## Career Objective
-
-My objective is to build a career in cybersecurity, strengthen my technical and analytical capabilities, and contribute to protecting organizational systems, digital infrastructure, and sensitive information against evolving cyber threats.
-
-## Connect
-
-- **GitHub:** [marishislaweyn-alt](https://github.com/marishislaweyn-alt)
-
----
-
-*Building knowledge. Developing practical skills. Strengthening digital security.*
+- Resume and final portfolio polish are reserved for the end of the program.
+- No private, copyrighted, or proprietary files are stored here; keep drafts private until ready to share.
